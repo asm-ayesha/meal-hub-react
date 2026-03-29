@@ -1,0 +1,30 @@
+.card{
+    border: 2px solid #79AE6F;
+    border-radius: 10px;
+    text-align: center;
+}
+.card img{
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+}
+
+.food-container{
+    
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    
+}
+
+.food-parent{
+    max-width: 1000px;
+    margin: 100px auto;
+    display: flex;
+    gap: 20px;
+}
+
+.food-right{
+    background-color: #79AE6F;
+    border-radius: 10px;
+    padding: 20px;
+}
